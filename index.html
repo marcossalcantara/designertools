@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de QR Code | Premium</title>
+    <!-- Font Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <main class="app-container">
+        <header class="app-header">
+            <h1>Gerador de QR Code</h1>
+            <p>Insira qualquer URL para baixar instantaneamente seu QR Code em PNG.</p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-wrapper">
+                <i class="ph ph-link input-icon"></i>
+                <input type="text" inputmode="url" id="url-input" placeholder="Cole seu link aqui..." autocomplete="off">
+            </div>
+            <p id="error-message" class="error-text"></p>
+            <button id="btn-generate" class="btn btn-primary" style="margin-top: 0.5rem; width: 100%;">
+                <i class="ph ph-download-simple"></i>
+                Baixar QR Code (PNG)
+            </button>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>Um produto Navegador | Desenvolvido por Marcos Alcântara</p>
+        <a href="https://wa.me/" target="_blank" class="footer-link">
+            <!-- Ícone do WhatsApp em SVG -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,1.5l-19.24,16a3.63,3.63,0,0,1-4,0,107.84,107.84,0,0,1-32.89-32.89,3.63,3.63,0,0,1,0-4l16-19.24a8,8,0,0,0,1.5-8l-16-32a8,8,0,0,0-9.67-4.11L41.6,56.36A8,8,0,0,0,34.88,67.6,180.12,180.12,0,0,0,214.41,247.11a8,8,0,0,0,11.23-6.72l10.27-41.69A8,8,0,0,0,227.8,189.05Z"></path></svg>
+            Quero um projeto
+        </a>
+    </footer>
+
+    <!-- QRCode Library (qrcode-generator - Kazuhiko Arase) -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
